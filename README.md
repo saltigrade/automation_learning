@@ -1,1 +1,1 @@
-Learning in automation frameworks - in particular cypress and playwright.
+Learning in automation frameworks - in particular playwright (cypress).
