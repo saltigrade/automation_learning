@@ -21,7 +21,7 @@ export class LoginPage {
   // Například: typeUsername - jeden krok, login - sdružení více kroků
   // Atomické metody používáme, když danou funkcionalitu testujeme a sdružující metody například pro preconditions jiných testů
 
-  // ! Testovací data NIKDY nedáváme do metod, ale dáváme je do parametru
+  // ! Testovací data NIKDY nedáváme do metod, ale dáváme je do parametru!!!
   async typeUsername(username: string) {
     await this.usernameInput.fill(username);
   }
