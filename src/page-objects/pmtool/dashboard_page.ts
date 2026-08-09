@@ -5,7 +5,7 @@ export class DashboardPage {
   private readonly logoutButton: Locator;
   private readonly page: Page;
 
-  constructor(page: page) {
+  constructor(page: Page) {
     this.page = page;
     this.profileButton = page.locator("#user_dropdown");
     this.logoutButton = page.locator("#logout");
